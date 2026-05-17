@@ -56,10 +56,21 @@ python forecast_tool.py --train-data sample_history.csv --horizon 30 --output pr
 
 ## Demo
 
-Run the Windows demo script:
+There are two pre-built demo scripts:
 
-```bash
-run_demo.bat
+- `run_demo.bat` — Windows batch script
+- `run_demo.ps1` — PowerShell script
+
+Run the PowerShell demo from the repository folder:
+
+```powershell
+.\run_demo.ps1
+```
+
+Run the batch-file demo:
+
+```powershell
+.\run_demo.bat
 ```
 
 ## Output
